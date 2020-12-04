@@ -4,7 +4,7 @@ This tutorial assumes you have already downloaded and extracted the [BIN-Fabric-
 
 ### Gradle.properties
 1. Open `gradle.properties` with notepad++ or any other text editor that is **NOT** normal notepad.
-2. Where `mod_version` is, set it to any [Semantic](https://semver.org) comliant version you want. Ideally 1.0 if it is the first version of your mod.
+2. Where `mod_version` is, set it to any [Semantic](https://semver.org) compliant version you want. Ideally 1.0 if it is the first version of your mod.
 3. Where `archives_base_name` is, change it to what your mod file should be called. Do not add the version to the file name.
 4. (Optional) Where `maven_group` is, set it to your maven group to publish under. I do not recommend touching this if you dont know how to use maven.
 
@@ -19,7 +19,7 @@ This tutorial assumes you have already downloaded and extracted the [BIN-Fabric-
 8. Go to `icon` and replace `modid` with your own mod ID.
 9. Remove the `main` entry from `entrypoints`, but do not get rid of `entrypoints` as you will need it later.
 10. Go to `mixins` and remove the whole `mixins` entry.
-11. Add a comma (`,`) to the end of minecraft entry in `depends` and add in: `"stationloader": "1.3*"`, replacing `1.3*` with `1.4` if you plan on using `1.4`.
+11. Add a comma (`,`) to the end of the minecraft entry in `depends` and add in: `"stationloader": "1.3*"`, replacing `1.3*` with `1.4*` if you plan on using `1.4`.
 
 ### File Names
 1. Rename `src/main/resources/assets/modid` and replace `modid` with your own mod ID.
