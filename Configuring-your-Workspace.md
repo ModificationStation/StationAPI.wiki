@@ -1,4 +1,4 @@
-This tutorial assumes you have already downloaded and extracted the [BIN-Fabric-Example-Mod](https://github.com/calmilamsy/BIN-fabric-example-mod), along with following [Using This To Make Mods](https://github.com/ModificationStation/StationLoader#using-this-to-make-mods) section in the main page.
+This tutorial assumes you have already downloaded and extracted the [BIN-Fabric-Example-Mod](https://github.com/calmilamsy/BIN-fabric-example-mod), along with following the [Using This To Make Mods](https://github.com/ModificationStation/StationLoader#using-this-to-make-mods) section in the main page.
 
 ## This tutorial works for all versions of SL.
 
