@@ -25,6 +25,8 @@ If you don't want any GitHub integration or want to add it later:
 3. Open IntelliJ, click `Open` and choose the folder you've downloaded.
 4. Wait until the project finishes importing.
 
+***
+
 # Troubleshooting
 
 ## Wrong Java version
