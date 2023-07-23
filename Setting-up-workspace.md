@@ -1,12 +1,10 @@
-# Setting up workspace
-
 We're going to use [IntelliJ IDEA](https://www.jetbrains.com/idea) throughout this wiki, as it's the most supported IDE for modding Minecraft.
 
 To setup a StationAPI workspace, you simply need to use [the template repo](https://github.com/calmilamsy/stationapi-example-mod).
 
 There are two approaches to this.
 
-## 1. Generating a GitHub Repo
+# 1. Generating a GitHub Repo
 
 It involves creating your own GitHub repo for your StationAPI workspace.
 
@@ -19,7 +17,7 @@ To generate your own GitHub repo with StationAPI:
 4. Choose GitHub, login if you haven't already, then choose the repo you've just created and click `Clone`.
 5. Wait until the project finishes importing.
 
-## 2. Getting a local workspace
+# 2. Getting a local workspace
 
 If you don't want any GitHub integration or want to add it later:
 1. Go to the template repo's page and use `Code` -> `Download ZIP` buttons.
@@ -27,9 +25,9 @@ If you don't want any GitHub integration or want to add it later:
 3. Open IntelliJ, click `Open` and choose the folder you've downloaded.
 4. Wait until the project finishes importing.
 
-## Troubleshooting
+# Troubleshooting
 
-### Wrong Java version
+## Wrong Java version
 
 If during project import an error occurred related to wrong Java version being used:
 1. Go to `File` -> `Project Structure` -> `Project Settings` -> `Project`
