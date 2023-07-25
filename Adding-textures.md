@@ -1,5 +1,3 @@
-StationAPI introduces a way more flexible render engine on top of vanilla one that allows for custom textures and custom format, data-driven models.
-
 # Adding individual atlas textures
 
 StationAPI overrides both `/terrain.png` and `/gui/items.png` atlases with its own extendable atlas which merges the former two together.
