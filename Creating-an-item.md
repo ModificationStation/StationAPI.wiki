@@ -34,7 +34,7 @@ Now, to actually instantiate an item, we'll use one of the `Template*` classes S
 ```java
 public class MyItems {
     @Entrypoint.ModID
-    public static final ModID MODID = Null.get();
+    final ModID MODID = Null.get();
 
     public static ItemBase myItem;
 
