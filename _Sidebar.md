@@ -1,3 +1,4 @@
 - Using StationAPI
     - [Setting up workspace](Setting-up-workspace)
     - [Entrypoints](Entrypoints)
+    - [Registries](Registries)
