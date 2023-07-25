@@ -2,3 +2,5 @@
     - [Setting up workspace](Setting-up-workspace)
     - [Entrypoints](Entrypoints)
     - [Registries](Registries)
+    - Items
+        - [Creating an item](Creating-an-item)
