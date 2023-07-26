@@ -2,3 +2,4 @@ StationAPI is developed independently from Risugami's ModLoader style modding, s
 
 - [Merged environment](Merged-environment)
 - [Mixins](Mixins)
+- [Flattening](Flattening)
