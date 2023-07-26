@@ -20,7 +20,7 @@ public class MyBlocks {
 
 And, again, similar to items, we can set custom block properties, like so:
 ```java
-myBlock = myBlock = new TemplateBlockBase(modId.id("my_block"), Material.STONE).setHardness(1.5F).setTranslationKey(modId, "myBlock");
+myBlock = new TemplateBlockBase(modId.id("my_block"), Material.STONE).setHardness(1.5F).setTranslationKey(modId, "myBlock");
 ```
 
 ## Localization
