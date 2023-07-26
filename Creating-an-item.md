@@ -34,20 +34,20 @@ Now, to actually instantiate an item, we'll use one of the `Template*` classes S
 ```java
 public class MyItems {
     @Entrypoint.ModID
-    final ModID MODID = Null.get();
+    final ModID modId = Null.get();
 
     public static ItemBase myItem;
 
     @EventListener
     void registerItems(ItemRegistryEvent event) {
-        myItem = new TemplateItemBase(MODID.id("my_item"));
+        myItem = new TemplateItemBase(modId.id("my_item"));
     }
 }
 ```
 
 Unlike vanilla Minecraft and some other modding APIs, we use string-based identifiers instead of integer IDs.
 
-And, as you can see, we obtain an identifier using `MODID.id("my_item")` method. This is equivalent to `Identifier.of("my_modid:my_item")`, which is a more manual way of doing it.
+And, as you can see, we obtain an identifier using `modId.id("my_item")` method. This is equivalent to `Identifier.of("my_modid:my_item")`, which is a more manual way of doing it.
 
 # Item properties
 
@@ -55,7 +55,7 @@ We can give the item some custom properties, such as max stack size or a transla
 
 For example:
 ```java
-myItem = new TemplateItemBase(MODID.id("my_item")).setMaxStackSize(32).setTranslationKey(MODID, "myItem");
+myItem = new TemplateItemBase(modId.id("my_item")).setMaxStackSize(32).setTranslationKey(modId, "myItem");
 ```
 
 ## Localization
