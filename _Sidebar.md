@@ -11,3 +11,4 @@
 - [Migrating from MCP/RML](Migrating-from-MCP-ModLoader)
     - [Merged environment](Merged-environment)
     - [Mixins](Mixins)
+    - [Flattening](Flattening)
