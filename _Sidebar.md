@@ -4,5 +4,7 @@
     - [Registries](Registries)
     - Items
         - [Creating an item](Creating-an-item)
+    - Blocks
+        - [Creating a block](Creating-a-block)
     - [Renderer](Renderer)
         - [Adding textures](Adding-textures)
