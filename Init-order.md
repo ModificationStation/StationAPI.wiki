@@ -2,10 +2,12 @@ All of these are additionally prefixed with `net.modificationstation.stationapi.
 
 You should respect this init order, and you shouldn't ever try to reference things handled by later events early.
 
+Crossed out classes are deprecated, and are likely only here for backwards compatibility.
+
 - event.mod.InitEvent
-- event.mod.PreInitEvent (Called through a `PRE_INIT` phase listener on InitEvent)
+- event.mod.~~PreInitEvent~~ (Called through a `PRE_INIT` phase listener on InitEvent)
 - event.registry.JsonRecipeParserRegistryEvent
-- event.mod.PostInitEvent (Called through a `POST_INIT` phase listener on InitEvent)
+- event.mod.~~PostInitEvent~~ (Called through a `POST_INIT` phase listener on InitEvent)
 - event.registry.BlockRegistryEvent
 - event.registry.ItemRegistryEvent
 - event.achievement.AchievementRegisterEvent
