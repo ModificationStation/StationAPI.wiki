@@ -1,6 +1,7 @@
 - Using StationAPI
     - [Setting up workspace](Setting-up-workspace)
     - [Entrypoints](Entrypoints)
+        - [Init Order](Init-order)
     - [Registries](Registries)
     - Items
         - [Creating an item](Creating-an-item)
