@@ -1,8 +1,8 @@
-- `stationapi:verify_client`
+- `stationapi:verify_client`: `boolean`
   - Forces StationAPI to act as if this mod is required on clients when installed on a server.
-- `station-renderer-api-v0:contains_renderer`
+- `station-renderer-api-v0:contains_renderer`: `boolean`
   - Disables StAPI's custom renderer. For mods that add their own renderer.
-- `station-renderer-arsenic:force_compatibility`
+- `station-renderer-arsenic:force_compatibility`: `boolean`
   - Disables vanilla block tessellation and ensures vertex format compatibility.
-- `station-resource-loader-v0:<assets | data>_priority`
+- `station-resource-loader-v0:<assets | data>_priority`: `int|int[]`
   - Overrides the default priority. Can be used to force certain mods to load their resources before or after others.
