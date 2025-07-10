@@ -35,3 +35,4 @@ Crossed out classes are deprecated, and are likely only here for backwards compa
 - client.event.texture.TextureRegisterEvent
 - event.registry.DimensionRegistryEvent
 - event.registry.RegistriesFrozenEvent
+- event.init.InitFinishedEvent
