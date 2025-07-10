@@ -9,6 +9,7 @@
         - [Creating a block](Creating-a-block)
     - [Renderer](Renderer)
         - [Adding textures](Adding-textures)
+    - [Custom loader values](Custom-loader-values)
 - [Migrating from MCP/RML](Migrating-from-MCP-ModLoader)
     - [Merged environment](Merged-environment)
     - [Mixins](Mixins)
